@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #b1a1cb;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #222;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00adb5;
+}
+
+.resume-btn {
+    background: #00adb5;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* HEADER */
+header {
+    height: 100vh;
+    background: url('profile.jpeg') center/cover;
+    color: rgb(103, 17, 188);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+   
+}
+
+/* SECTIONS */
+section {
+    padding: 50px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* COLORS */
+#about { background: #e3f2fd; }
+#skills { background: #e8f5e9; }
+#projects { background: #fff3e0; }
+#achievements { background: #ede7f6; }
+#documents { background: #e0f7fa; }
+#contact { background: #fce4ec; }
+
+/* PROJECT CARDS */
+.project {
+    background: white;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* DOCUMENT CARDS */
+.doc {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
